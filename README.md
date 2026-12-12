@@ -15,6 +15,8 @@ Aplicație interactivă de învățare prin joc, despre inginerie din viața de 
 
 Fiecare misiune dă până la 3 stele (12 în total). Diploma „Inginera-șefă la Eva Express” apare după cursă și livrarea cu drona. Progresul și recordul la cursă se salvează în browser.
 
+Interfața are comutator **🇷🇴 RO / 🇬🇧 EN** (alegerea se salvează). Grafica e desenată realist: biciclista cu articulații care urmează pedalele, roți cu spițe, lanț cu zale, dronă quadcopter, oraș, păsări.
+
 Un singur fișier `index.html`, fără dependențe. Merge pe GitHub Pages, pe tabletă (are butoane pe ecran) și cu tastatura.
 
 Materiale: `LECTIE.md` (planul lecției de 60 de minute) și `FISA-ELEV.md` (fișa elevului, cu barem).
